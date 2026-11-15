@@ -1,0 +1,6 @@
+{
+  "name": "Smart Skin Analyser",
+  "description": "AI-assisted clinical dermatology screening and real-time skin disease detection system with hardware integration and clinical diagnostic reports.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
